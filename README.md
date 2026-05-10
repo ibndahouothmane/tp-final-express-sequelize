@@ -89,5 +89,4 @@ API e-commerce complète développée avec Sequelize.
 
 # 🚀 Auteur
 
-🇲🇦 Othmane Ibn Dahou  
-WordPress & PHP Developer | Building a Moroccan SaaS Platform
+🇲🇦 Othmane Ibn Dahou Idrissi 
